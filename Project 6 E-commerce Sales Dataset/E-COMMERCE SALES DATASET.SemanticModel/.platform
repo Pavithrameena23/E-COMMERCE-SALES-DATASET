@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "E-COMMERCE SALES DATASET"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "babc6d38-c6fa-49f2-a078-bfd627c66c5e"
+  }
+}

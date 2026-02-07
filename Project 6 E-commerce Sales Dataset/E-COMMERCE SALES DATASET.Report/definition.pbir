@@ -1,0 +1,9 @@
+{
+  "version": "4.0",
+  "datasetReference": {
+    "byPath": {
+      "path": "../E-COMMERCE SALES DATASET.SemanticModel"
+    },
+    "byConnection": null
+  }
+}

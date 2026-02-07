@@ -1,0 +1,2558 @@
+{
+  "compatibilityLevel": 1550,
+  "model": {
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Sale_Report\",\"P_L_March2021\",\"mmay2022\",\"International_sale_Report\",\"Expense_IIGF\",\"Cloud_Warehouse_Compersion_chart\",\"Amazon_Sale_Report\",\"DAX\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "1"
+      },
+      {
+        "name": "PBIDesktopVersion",
+        "value": "2.138.782.0 (24.11)"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "en-US",
+    "cultures": [
+      {
+        "name": "en-US",
+        "linguisticMetadata": {
+          "content": {
+            "Language": "en-US",
+            "Version": "1.0.0"
+          },
+          "contentType": "json"
+        }
+      }
+    ],
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "relationships": [
+      {
+        "name": "AutoDetected_8ad175b7-4481-4de4-8835-244f59e3f323",
+        "crossFilteringBehavior": "bothDirections",
+        "fromCardinality": "one",
+        "fromColumn": "index",
+        "fromTable": "P_L_March2021",
+        "toColumn": "index",
+        "toTable": "Sale_Report"
+      },
+      {
+        "name": "AutoDetected_747b613f-4159-413c-ac63-ece3dfbca5d9",
+        "crossFilteringBehavior": "bothDirections",
+        "fromCardinality": "one",
+        "fromColumn": "index",
+        "fromTable": "mmay2022",
+        "toColumn": "index",
+        "toTable": "Sale_Report"
+      },
+      {
+        "name": "AutoDetected_d3b92030-2be4-43a6-ab3a-0effa3fdfdaa",
+        "crossFilteringBehavior": "bothDirections",
+        "fromCardinality": "one",
+        "fromColumn": "Sku",
+        "fromTable": "mmay2022",
+        "isActive": false,
+        "toColumn": "Sku",
+        "toTable": "P_L_March2021"
+      },
+      {
+        "name": "729053d4-8ab3-49ef-841b-a3c57378f119",
+        "fromColumn": "DATE",
+        "fromTable": "International_sale_Report",
+        "joinOnDateBehavior": "datePartOnly",
+        "toColumn": "Date",
+        "toTable": "LocalDateTable_a1ed2f80-7661-48e6-9bc6-04f025d736c3"
+      },
+      {
+        "name": "e973fca5-ca49-4fd6-bb48-1c422f188d30",
+        "fromColumn": "Months",
+        "fromTable": "International_sale_Report",
+        "joinOnDateBehavior": "datePartOnly",
+        "toColumn": "Date",
+        "toTable": "LocalDateTable_906db937-8727-429d-83dd-47e676ebf574"
+      },
+      {
+        "name": "AutoDetected_1b8e09b2-bbea-4b71-a181-791f1b7e105c",
+        "crossFilteringBehavior": "bothDirections",
+        "fromCardinality": "one",
+        "fromColumn": "index",
+        "fromTable": "Sale_Report",
+        "toColumn": "index",
+        "toTable": "International_sale_Report"
+      },
+      {
+        "name": "AutoDetected_32e2f232-7e51-4042-985f-41a56fac2507",
+        "crossFilteringBehavior": "bothDirections",
+        "fromCardinality": "one",
+        "fromColumn": "index",
+        "fromTable": "P_L_March2021",
+        "isActive": false,
+        "toColumn": "index",
+        "toTable": "International_sale_Report"
+      },
+      {
+        "name": "AutoDetected_0015002e-dfbd-470c-8755-8b6b1d413109",
+        "crossFilteringBehavior": "bothDirections",
+        "fromCardinality": "one",
+        "fromColumn": "index",
+        "fromTable": "mmay2022",
+        "isActive": false,
+        "toColumn": "index",
+        "toTable": "International_sale_Report"
+      },
+      {
+        "name": "AutoDetected_5adad6ef-d7b7-4a76-9388-dcb48423f514",
+        "crossFilteringBehavior": "bothDirections",
+        "fromCardinality": "one",
+        "fromColumn": "index",
+        "fromTable": "Expense_IIGF",
+        "toColumn": "index",
+        "toTable": "International_sale_Report"
+      },
+      {
+        "name": "AutoDetected_eaf635eb-b79e-45e6-907e-efd78efa0ede",
+        "crossFilteringBehavior": "bothDirections",
+        "fromCardinality": "one",
+        "fromColumn": "index",
+        "fromTable": "Cloud_Warehouse_Compersion_chart",
+        "toColumn": "index",
+        "toTable": "International_sale_Report"
+      },
+      {
+        "name": "efad771f-2d72-445e-a232-78042c5d0036",
+        "fromColumn": "Date",
+        "fromTable": "Amazon_Sale_Report",
+        "joinOnDateBehavior": "datePartOnly",
+        "toColumn": "Date",
+        "toTable": "LocalDateTable_415efa59-1671-4cb4-8f28-2a7b7ed11849"
+      },
+      {
+        "name": "AutoDetected_eccf01f5-ce40-4786-b862-7e0d3bda79b5",
+        "crossFilteringBehavior": "bothDirections",
+        "fromCardinality": "one",
+        "fromColumn": "index",
+        "fromTable": "Sale_Report",
+        "toColumn": "index",
+        "toTable": "Amazon_Sale_Report"
+      },
+      {
+        "name": "AutoDetected_9e4fd4ff-a5ee-47f6-83dd-ec8d84add8a5",
+        "crossFilteringBehavior": "bothDirections",
+        "fromCardinality": "one",
+        "fromColumn": "index",
+        "fromTable": "P_L_March2021",
+        "isActive": false,
+        "toColumn": "index",
+        "toTable": "Amazon_Sale_Report"
+      },
+      {
+        "name": "AutoDetected_ef7eabed-0a43-4deb-9ab5-e3cd21307ccf",
+        "crossFilteringBehavior": "bothDirections",
+        "fromCardinality": "one",
+        "fromColumn": "index",
+        "fromTable": "mmay2022",
+        "isActive": false,
+        "toColumn": "index",
+        "toTable": "Amazon_Sale_Report"
+      },
+      {
+        "name": "AutoDetected_fde6fbbe-44e2-48a5-8a12-c1a279ffc655",
+        "crossFilteringBehavior": "bothDirections",
+        "fromCardinality": "one",
+        "fromColumn": "index",
+        "fromTable": "International_sale_Report",
+        "isActive": false,
+        "toColumn": "index",
+        "toTable": "Amazon_Sale_Report"
+      },
+      {
+        "name": "AutoDetected_e5d37e68-5ce6-4780-ae7a-d5c58d77101e",
+        "crossFilteringBehavior": "bothDirections",
+        "fromCardinality": "one",
+        "fromColumn": "index",
+        "fromTable": "Expense_IIGF",
+        "isActive": false,
+        "toColumn": "index",
+        "toTable": "Amazon_Sale_Report"
+      },
+      {
+        "name": "AutoDetected_96ce477f-c822-44d1-ae54-3fbd4a2d4d26",
+        "crossFilteringBehavior": "bothDirections",
+        "fromCardinality": "one",
+        "fromColumn": "index",
+        "fromTable": "Cloud_Warehouse_Compersion_chart",
+        "isActive": false,
+        "toColumn": "index",
+        "toTable": "Amazon_Sale_Report"
+      }
+    ],
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Sale_Report",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "index",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "ca579da1-9309-4cf1-8fcf-bc4d541c924d",
+            "sourceColumn": "index",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SKU Code",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "1bf4635e-7071-4af4-819c-2d607c4fc91a",
+            "sourceColumn": "SKU Code",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Design No.",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "956344c3-d9b2-4f32-8a60-d9b0fefb3b09",
+            "sourceColumn": "Design No.",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Stock",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "afe0b2f7-073c-4497-908b-1f79700bfa77",
+            "sourceColumn": "Stock",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Category",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "b4743197-5722-4dd3-99b4-08489c0ce3a7",
+            "sourceColumn": "Category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Size",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "c5ccfe60-13e8-4a64-a3ee-5ebce07ab900",
+            "sourceColumn": "Size",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Color",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "92a0ba13-024d-4262-bbde-ab1c6e12504a",
+            "sourceColumn": "Color",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "c60d2d52-5f79-4103-b281-225db6b97f94",
+        "partitions": [
+          {
+            "name": "Sale_Report",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Excel.Workbook(File.Contents(\"C:\\Users\\Lenovo\\Desktop\\Quantum Analytics DAF program\\DAFI Project\\Project Analysis Power BI\\Project 6 E-commerce Sales Dataset\\excel\\Sale Report.xlsx\"), null, true),",
+                "    Sale_Report_Table = Source{[Item=\"Sale_Report\",Kind=\"Table\"]}[Data],",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(Sale_Report_Table,{{\"index\", Int64.Type}, {\"SKU Code\", type any}, {\"Design No.\", type text}, {\"Stock\", Int64.Type}, {\"Category\", type text}, {\"Size\", type text}, {\"Color\", type text}}),",
+                "    #\"Filtered Rows\" = Table.SelectRows(#\"Changed Type\", each true),",
+                "    #\"Removed Errors\" = Table.RemoveRowsWithErrors(#\"Filtered Rows\", {\"SKU Code\"}),",
+                "    #\"Filtered Rows1\" = Table.SelectRows(#\"Removed Errors\", each true),",
+                "    #\"Replaced Value\" = Table.ReplaceValue(#\"Filtered Rows1\",null,\"unknown\",Replacer.ReplaceValue,{\"SKU Code\"}),",
+                "    #\"Removed Duplicates\" = Table.Distinct(#\"Replaced Value\", {\"index\"}),",
+                "    #\"Filtered Rows2\" = Table.SelectRows(#\"Removed Duplicates\", each ([Category] <> null))",
+                "in",
+                "    #\"Filtered Rows2\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DateTableTemplate_e70de863-9957-4c31-9ae5-6f7f8c761ba7",
+        "annotations": [
+          {
+            "name": "__PBI_TemplateDateTable",
+            "value": "true"
+          },
+          {
+            "name": "DefaultItem",
+            "value": "DateHierarchy"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataCategory": "PaddedDateTableDates",
+            "dataType": "dateTime",
+            "isHidden": true,
+            "isNameInferred": true,
+            "lineageTag": "59fcaba5-d988-45ea-9bfe-61b625b4b20b",
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Year"
+              }
+            ],
+            "dataCategory": "Years",
+            "dataType": "int64",
+            "expression": "YEAR([Date])",
+            "isHidden": true,
+            "lineageTag": "14a4d15c-6773-4f08-8449-d5ec0f0c0aba",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "MonthNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "MonthNumber"
+              }
+            ],
+            "dataCategory": "MonthOfYear",
+            "dataType": "int64",
+            "expression": "MONTH([Date])",
+            "isHidden": true,
+            "lineageTag": "0718b037-e3a8-4cf6-86a2-a327015670d9",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Month"
+              }
+            ],
+            "dataCategory": "Months",
+            "dataType": "string",
+            "expression": "FORMAT([Date], \"MMMM\")",
+            "isHidden": true,
+            "lineageTag": "04da819e-b6ec-4251-abc0-f87c2051fd90",
+            "sortByColumn": "MonthNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "QuarterNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "QuarterNumber"
+              }
+            ],
+            "dataCategory": "QuarterOfYear",
+            "dataType": "int64",
+            "expression": "INT(([MonthNo] + 2) / 3)",
+            "isHidden": true,
+            "lineageTag": "487323ca-69d8-4fdf-8a11-a869f702f9b9",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Quarter",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Quarter"
+              }
+            ],
+            "dataCategory": "Quarters",
+            "dataType": "string",
+            "expression": "\"Qtr \" & [QuarterNo]",
+            "isHidden": true,
+            "lineageTag": "d4d21930-3bca-446e-a9a0-a4619b1b1e5b",
+            "sortByColumn": "QuarterNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Day",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Day"
+              }
+            ],
+            "dataCategory": "DayOfMonth",
+            "dataType": "int64",
+            "expression": "DAY([Date])",
+            "isHidden": true,
+            "lineageTag": "3b1cc2e1-4155-4cf7-bb55-781e768d3998",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Date Hierarchy",
+            "annotations": [
+              {
+                "name": "TemplateId",
+                "value": "DateHierarchy"
+              }
+            ],
+            "levels": [
+              {
+                "name": "Year",
+                "column": "Year",
+                "lineageTag": "bf4e2c77-219b-4be9-a3a0-799638a622c0",
+                "ordinal": 0
+              },
+              {
+                "name": "Quarter",
+                "column": "Quarter",
+                "lineageTag": "ad3c231e-3413-44bf-a946-a0ceed8d46ab",
+                "ordinal": 1
+              },
+              {
+                "name": "Month",
+                "column": "Month",
+                "lineageTag": "6a760183-5551-41d4-b7a5-47bb157ed7f6",
+                "ordinal": 2
+              },
+              {
+                "name": "Day",
+                "column": "Day",
+                "lineageTag": "8ef20a82-45ad-4324-ae02-06cd7c743b22",
+                "ordinal": 3
+              }
+            ],
+            "lineageTag": "cbbb49cf-3f90-4931-99a2-ede4cddaeb55"
+          }
+        ],
+        "isHidden": true,
+        "isPrivate": true,
+        "lineageTag": "e6dc5015-8c6d-4828-b2f9-2a8436bfd672",
+        "partitions": [
+          {
+            "name": "DateTableTemplate_e70de863-9957-4c31-9ae5-6f7f8c761ba7",
+            "mode": "import",
+            "source": {
+              "expression": "Calendar(Date(2015,1,1), Date(2015,1,1))",
+              "type": "calculated"
+            }
+          }
+        ]
+      },
+      {
+        "name": "P_L_March2021",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "index",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "dd463765-b80f-453b-8047-e7c558ea77f9",
+            "sourceColumn": "index",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Sku",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "c135486d-253a-4b23-b6f3-46796ac4fa6b",
+            "sourceColumn": "Sku",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Style Id",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "5c54f9d4-0253-4a72-9500-b3192f458275",
+            "sourceColumn": "Style Id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Catalog",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "839a0316-9f8a-427f-ba65-7e602b89384f",
+            "sourceColumn": "Catalog",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Category",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "295b46f3-fd3e-4a1e-a41f-74c2d96e8279",
+            "sourceColumn": "Category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Weight",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "PBI_FormatHint",
+                "value": "{\"isGeneralNumber\":true}"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "bfa36c8a-b386-428b-ac5f-a1b6e64eb27f",
+            "sourceColumn": "Weight",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "TP 1",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "f5407fc8-a968-44b8-a8ea-0c5aba009d32",
+            "sourceColumn": "TP 1",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "TP 2",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "PBI_FormatHint",
+                "value": "{\"isGeneralNumber\":true}"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "104d7f05-751d-4a4d-bd4d-d4d385b2cc50",
+            "sourceColumn": "TP 2",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "MRP Old",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "8d49dcfc-f24d-4432-b686-b08e6a076601",
+            "sourceColumn": "MRP Old",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Final MRP Old",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "34e49e15-8fb0-424d-9788-51df72839323",
+            "sourceColumn": "Final MRP Old",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Ajio MRP",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "c791b004-0050-4802-89e9-5b71a4e2cd9f",
+            "sourceColumn": "Ajio MRP",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Amazon MRP",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "7245dcd1-d9dd-4eaa-9c33-9eb4c9fde46e",
+            "sourceColumn": "Amazon MRP",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Amazon FBA MRP",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "ebca0e4a-090c-48ed-817b-5425875f94c5",
+            "sourceColumn": "Amazon FBA MRP",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Flipkart MRP",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "1e1d8f66-28b7-4878-bcb6-3ec238ce6975",
+            "sourceColumn": "Flipkart MRP",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Limeroad MRP",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "032bac66-6d19-4b2e-b84d-0d6c32b4b384",
+            "sourceColumn": "Limeroad MRP",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Myntra MRP",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "908b3894-5579-49e1-8ee9-244ad7bc601a",
+            "sourceColumn": "Myntra MRP",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Paytm MRP",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "f560dea2-cc6d-457d-832d-5e5f3d92d37a",
+            "sourceColumn": "Paytm MRP",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Snapdeal MRP",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "079046a5-3e7d-4b96-8e6f-8ef15728930b",
+            "sourceColumn": "Snapdeal MRP",
+            "summarizeBy": "sum"
+          }
+        ],
+        "lineageTag": "1567b65c-9cc9-4200-8a40-4141040e992f",
+        "partitions": [
+          {
+            "name": "P_L_March2021",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Excel.Workbook(File.Contents(\"C:\\Users\\Lenovo\\Desktop\\Quantum Analytics DAF program\\DAFI Project\\Project Analysis Power BI\\Project 6 E-commerce Sales Dataset\\excel\\P  L March 2021.xlsx\"), null, true),",
+                "    P_L_March2021_Table = Source{[Item=\"P_L_March2021\",Kind=\"Table\"]}[Data],",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(P_L_March2021_Table,{{\"index\", Int64.Type}, {\"Sku\", type text}, {\"Style Id\", type text}, {\"Catalog\", type text}, {\"Category\", type text}, {\"Weight\", type number}, {\"TP 1\", Int64.Type}, {\"TP 2\", type number}, {\"MRP Old\", Int64.Type}, {\"Final MRP Old\", Int64.Type}, {\"Ajio MRP\", Int64.Type}, {\"Amazon MRP\", Int64.Type}, {\"Amazon FBA MRP\", Int64.Type}, {\"Flipkart MRP\", Int64.Type}, {\"Limeroad MRP\", Int64.Type}, {\"Myntra MRP\", Int64.Type}, {\"Paytm MRP\", Int64.Type}, {\"Snapdeal MRP\", Int64.Type}}),",
+                "    #\"Removed Errors\" = Table.RemoveRowsWithErrors(#\"Changed Type\", {\"index\", \"Sku\", \"Style Id\", \"Catalog\", \"Category\", \"Weight\", \"TP 1\", \"TP 2\", \"MRP Old\", \"Final MRP Old\", \"Ajio MRP\", \"Amazon MRP\", \"Amazon FBA MRP\", \"Flipkart MRP\", \"Limeroad MRP\", \"Myntra MRP\", \"Paytm MRP\", \"Snapdeal MRP\"}),",
+                "    #\"Filtered Rows\" = Table.SelectRows(#\"Removed Errors\", each true),",
+                "    #\"Removed Duplicates\" = Table.Distinct(#\"Filtered Rows\", {\"index\"})",
+                "in",
+                "    #\"Removed Duplicates\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "mmay2022",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "index",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "5aa0057b-965f-4c9c-80fe-ec25ae61160d",
+            "sourceColumn": "index",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Sku",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "1d480a31-4b1e-4fc1-a0d1-e288efbb5db6",
+            "sourceColumn": "Sku",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Style Id",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "6f1ac5b8-c0ac-44d5-aeb8-fac8bbd12b45",
+            "sourceColumn": "Style Id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Catalog",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "3ff3d16d-402c-4071-a478-e3671db245b7",
+            "sourceColumn": "Catalog",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Category",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "4d7729c0-033d-4234-9755-f3f43e0713e0",
+            "sourceColumn": "Category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Weight",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "PBI_FormatHint",
+                "value": "{\"isGeneralNumber\":true}"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "8aa49507-20fe-4d6d-84a5-a5a3affb1cb2",
+            "sourceColumn": "Weight",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "TP",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "563c3e51-8d83-4bf9-b018-9f33713c8dd4",
+            "sourceColumn": "TP",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "MRP Old",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "66b5ca24-d479-468a-bdd3-bbe0ecd9eac6",
+            "sourceColumn": "MRP Old",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Final MRP Old",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "8ffd0957-4881-47ae-94bd-3513d7a3bab3",
+            "sourceColumn": "Final MRP Old",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Ajio MRP",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "6c390ab2-4579-4060-88ea-18d52e53efdb",
+            "sourceColumn": "Ajio MRP",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Amazon MRP",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "b1cd08ce-91cc-40f0-afd2-765070c80e5d",
+            "sourceColumn": "Amazon MRP",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Amazon FBA MRP",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "3d6f3848-e38d-42b9-bd49-88cc5c03ead6",
+            "sourceColumn": "Amazon FBA MRP",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Flipkart MRP",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "318764f9-dbd3-4079-94e8-2bab0478920b",
+            "sourceColumn": "Flipkart MRP",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Limeroad MRP",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "25ae43dd-e9b2-4362-a6a9-af3c5e5a4f87",
+            "sourceColumn": "Limeroad MRP",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Myntra MRP",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "d495bd4d-4573-41bf-bb8e-87749a86a429",
+            "sourceColumn": "Myntra MRP",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Paytm MRP",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "18a519bd-1f53-4b97-a933-427b657e678f",
+            "sourceColumn": "Paytm MRP",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Snapdeal MRP",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "71f1f44a-5762-414f-9750-0334d6f11b5d",
+            "sourceColumn": "Snapdeal MRP",
+            "summarizeBy": "sum"
+          }
+        ],
+        "lineageTag": "f4542b70-f216-4c0f-b5b8-386a68cc8096",
+        "partitions": [
+          {
+            "name": "mmay2022",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Excel.Workbook(File.Contents(\"C:\\Users\\Lenovo\\Desktop\\Quantum Analytics DAF program\\DAFI Project\\Project Analysis Power BI\\Project 6 E-commerce Sales Dataset\\excel\\May-2022.xlsx\"), null, true),",
+                "    mmay2022_Table = Source{[Item=\"mmay2022\",Kind=\"Table\"]}[Data],",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(mmay2022_Table,{{\"index\", Int64.Type}, {\"Sku\", type text}, {\"Style Id\", type text}, {\"Catalog\", type text}, {\"Category\", type text}, {\"Weight\", type number}, {\"TP\", Int64.Type}, {\"MRP Old\", Int64.Type}, {\"Final MRP Old\", Int64.Type}, {\"Ajio MRP\", Int64.Type}, {\"Amazon MRP\", Int64.Type}, {\"Amazon FBA MRP\", Int64.Type}, {\"Flipkart MRP\", Int64.Type}, {\"Limeroad MRP\", Int64.Type}, {\"Myntra MRP\", Int64.Type}, {\"Paytm MRP\", Int64.Type}, {\"Snapdeal MRP\", Int64.Type}}),",
+                "    #\"Removed Errors\" = Table.RemoveRowsWithErrors(#\"Changed Type\", {\"index\", \"Sku\", \"Style Id\", \"Catalog\", \"Category\", \"Weight\", \"TP\", \"MRP Old\", \"Final MRP Old\", \"Ajio MRP\", \"Amazon MRP\", \"Amazon FBA MRP\", \"Flipkart MRP\", \"Limeroad MRP\", \"Myntra MRP\", \"Paytm MRP\", \"Snapdeal MRP\"}),",
+                "    #\"Removed Duplicates\" = Table.Distinct(#\"Removed Errors\", {\"index\"})",
+                "in",
+                "    #\"Removed Duplicates\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "International_sale_Report",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "index",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "b1006be9-8565-4526-929b-dea1e3e2faa2",
+            "sourceColumn": "index",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DATE",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "Long Date",
+            "lineageTag": "016c7a0a-f162-4c37-b3fa-d5990f4d0222",
+            "sourceColumn": "DATE",
+            "summarizeBy": "none",
+            "variations": [
+              {
+                "name": "Variation",
+                "defaultHierarchy": {
+                  "hierarchy": "Date Hierarchy",
+                  "table": "LocalDateTable_a1ed2f80-7661-48e6-9bc6-04f025d736c3"
+                },
+                "isDefault": true,
+                "relationship": "729053d4-8ab3-49ef-841b-a3c57378f119"
+              }
+            ]
+          },
+          {
+            "name": "Months",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "Long Date",
+            "lineageTag": "c3be160f-61b1-4db6-b55b-6bb2ee203e66",
+            "sourceColumn": "Months",
+            "summarizeBy": "none",
+            "variations": [
+              {
+                "name": "Variation",
+                "defaultHierarchy": {
+                  "hierarchy": "Date Hierarchy",
+                  "table": "LocalDateTable_906db937-8727-429d-83dd-47e676ebf574"
+                },
+                "isDefault": true,
+                "relationship": "e973fca5-ca49-4fd6-bb48-1c422f188d30"
+              }
+            ]
+          },
+          {
+            "name": "CUSTOMER",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "89db03f0-3b48-4fa8-89a5-d7028126cbcd",
+            "sourceColumn": "CUSTOMER",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Style",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "537e225e-2ee1-4dca-8593-886c4ae22045",
+            "sourceColumn": "Style",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SKU",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "7082c8fc-fda9-4f63-8ae6-0385dd37c465",
+            "sourceColumn": "SKU",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Size",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "740437a2-0ff4-4885-b9e7-0c4d8d95e9a8",
+            "sourceColumn": "Size",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "PCS",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "351d16fc-27c8-41f4-9823-f04af422b973",
+            "sourceColumn": "PCS",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "RATE",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "PBI_FormatHint",
+                "value": "{\"isGeneralNumber\":true}"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "9f4b3dfe-711c-42e0-b644-1c31db909b3d",
+            "sourceColumn": "RATE",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "GROSS AMT",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "db20eb37-6811-4920-81c6-6134abb7cf43",
+            "sourceColumn": "GROSS AMT",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Month Name",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "4a3eed83-8603-46d5-bdf1-a107165035d0",
+            "sourceColumn": "Month Name",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "3927b692-c841-420b-9877-b421efbbecbd",
+        "partitions": [
+          {
+            "name": "International_sale_Report",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Excel.Workbook(File.Contents(\"C:\\Users\\Lenovo\\Desktop\\Quantum Analytics DAF program\\DAFI Project\\Project Analysis Power BI\\Project 6 E-commerce Sales Dataset\\excel\\International sale Report.xlsx\"), null, true),",
+                "    International_sale_Report_Table = Source{[Item=\"International_sale_Report\",Kind=\"Table\"]}[Data],",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(International_sale_Report_Table,{{\"index\", Int64.Type}, {\"DATE\", type date}, {\"Months\", type date}, {\"CUSTOMER\", type text}, {\"Style\", type text}, {\"SKU\", type text}, {\"Size\", type text}, {\"PCS\", Int64.Type}, {\"RATE\", type number}, {\"GROSS AMT\", Int64.Type}}),",
+                "    #\"Removed Errors\" = Table.RemoveRowsWithErrors(#\"Changed Type\", {\"index\", \"DATE\", \"Months\", \"CUSTOMER\", \"Style\", \"SKU\", \"Size\", \"PCS\", \"RATE\", \"GROSS AMT\"}),",
+                "    #\"Removed Duplicates\" = Table.Distinct(#\"Removed Errors\", {\"index\"}),",
+                "    #\"Inserted Month Name\" = Table.AddColumn(#\"Removed Duplicates\", \"Month Name\", each Date.MonthName([Months]), type text)",
+                "in",
+                "    #\"Inserted Month Name\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LocalDateTable_a1ed2f80-7661-48e6-9bc6-04f025d736c3",
+        "annotations": [
+          {
+            "name": "__PBI_LocalDateTable",
+            "value": "true"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataCategory": "PaddedDateTableDates",
+            "dataType": "dateTime",
+            "isHidden": true,
+            "isNameInferred": true,
+            "lineageTag": "7462e18f-af38-47ee-8a48-ac762f5e1817",
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Year"
+              }
+            ],
+            "dataCategory": "Years",
+            "dataType": "int64",
+            "expression": "YEAR([Date])",
+            "isHidden": true,
+            "lineageTag": "29cebd9e-dc27-458d-86e7-bc4b938155eb",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "MonthNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "MonthNumber"
+              }
+            ],
+            "dataCategory": "MonthOfYear",
+            "dataType": "int64",
+            "expression": "MONTH([Date])",
+            "isHidden": true,
+            "lineageTag": "302720b8-7020-4351-8cd6-10f958a19a6c",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Month"
+              }
+            ],
+            "dataCategory": "Months",
+            "dataType": "string",
+            "expression": "FORMAT([Date], \"MMMM\")",
+            "isHidden": true,
+            "lineageTag": "88eaf21f-e84c-4863-ad44-efaba90cd79f",
+            "sortByColumn": "MonthNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "QuarterNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "QuarterNumber"
+              }
+            ],
+            "dataCategory": "QuarterOfYear",
+            "dataType": "int64",
+            "expression": "INT(([MonthNo] + 2) / 3)",
+            "isHidden": true,
+            "lineageTag": "24973f57-3f58-4998-910c-57cc7d027abb",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Quarter",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Quarter"
+              }
+            ],
+            "dataCategory": "Quarters",
+            "dataType": "string",
+            "expression": "\"Qtr \" & [QuarterNo]",
+            "isHidden": true,
+            "lineageTag": "d665e221-97dd-48d5-b616-c8c2ea49b915",
+            "sortByColumn": "QuarterNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Day",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Day"
+              }
+            ],
+            "dataCategory": "DayOfMonth",
+            "dataType": "int64",
+            "expression": "DAY([Date])",
+            "isHidden": true,
+            "lineageTag": "5ec64061-72c3-4a02-a772-30f60892032c",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Date Hierarchy",
+            "annotations": [
+              {
+                "name": "TemplateId",
+                "value": "DateHierarchy"
+              }
+            ],
+            "levels": [
+              {
+                "name": "Year",
+                "column": "Year",
+                "lineageTag": "6946f2b3-d0d5-4ff8-9344-5842538e3146",
+                "ordinal": 0
+              },
+              {
+                "name": "Quarter",
+                "column": "Quarter",
+                "lineageTag": "10222785-22aa-406f-95be-93fa76d50709",
+                "ordinal": 1
+              },
+              {
+                "name": "Month",
+                "column": "Month",
+                "lineageTag": "f3fd6266-459a-4b40-8011-301270b683ae",
+                "ordinal": 2
+              },
+              {
+                "name": "Day",
+                "column": "Day",
+                "lineageTag": "542b7cb0-86b2-446f-8add-c8d2ddc07856",
+                "ordinal": 3
+              }
+            ],
+            "lineageTag": "114fe81a-ca25-4cdf-a793-7dbf20c31349"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "fb3df634-f541-4601-94b1-e64e276ee228",
+        "partitions": [
+          {
+            "name": "LocalDateTable_a1ed2f80-7661-48e6-9bc6-04f025d736c3",
+            "mode": "import",
+            "source": {
+              "expression": "Calendar(Date(Year(MIN('International_sale_Report'[DATE])), 1, 1), Date(Year(MAX('International_sale_Report'[DATE])), 12, 31))",
+              "type": "calculated"
+            }
+          }
+        ],
+        "showAsVariationsOnly": true
+      },
+      {
+        "name": "LocalDateTable_906db937-8727-429d-83dd-47e676ebf574",
+        "annotations": [
+          {
+            "name": "__PBI_LocalDateTable",
+            "value": "true"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataCategory": "PaddedDateTableDates",
+            "dataType": "dateTime",
+            "isHidden": true,
+            "isNameInferred": true,
+            "lineageTag": "6acf42af-4b2e-4d91-a190-d1626f3a4a89",
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Year"
+              }
+            ],
+            "dataCategory": "Years",
+            "dataType": "int64",
+            "expression": "YEAR([Date])",
+            "isHidden": true,
+            "lineageTag": "af67dbd2-4967-4a25-8d30-daec7ba37afa",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "MonthNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "MonthNumber"
+              }
+            ],
+            "dataCategory": "MonthOfYear",
+            "dataType": "int64",
+            "expression": "MONTH([Date])",
+            "isHidden": true,
+            "lineageTag": "e4984fd0-1c7e-4435-8f3b-3c0f5fbb94f9",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Month"
+              }
+            ],
+            "dataCategory": "Months",
+            "dataType": "string",
+            "expression": "FORMAT([Date], \"MMMM\")",
+            "isHidden": true,
+            "lineageTag": "7008ee1b-693f-4d37-8d86-c6c996222cbe",
+            "sortByColumn": "MonthNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "QuarterNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "QuarterNumber"
+              }
+            ],
+            "dataCategory": "QuarterOfYear",
+            "dataType": "int64",
+            "expression": "INT(([MonthNo] + 2) / 3)",
+            "isHidden": true,
+            "lineageTag": "911f88c2-80eb-47b4-b57d-200daa60dcd6",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Quarter",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Quarter"
+              }
+            ],
+            "dataCategory": "Quarters",
+            "dataType": "string",
+            "expression": "\"Qtr \" & [QuarterNo]",
+            "isHidden": true,
+            "lineageTag": "21b63c1e-163d-4f0d-a088-a44417766f51",
+            "sortByColumn": "QuarterNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Day",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Day"
+              }
+            ],
+            "dataCategory": "DayOfMonth",
+            "dataType": "int64",
+            "expression": "DAY([Date])",
+            "isHidden": true,
+            "lineageTag": "4c0a1e88-5f67-4f29-a525-eba0f0cb74c7",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Date Hierarchy",
+            "annotations": [
+              {
+                "name": "TemplateId",
+                "value": "DateHierarchy"
+              }
+            ],
+            "levels": [
+              {
+                "name": "Year",
+                "column": "Year",
+                "lineageTag": "b43a9b93-be5c-480d-b373-11c7f9b57e56",
+                "ordinal": 0
+              },
+              {
+                "name": "Quarter",
+                "column": "Quarter",
+                "lineageTag": "265371a7-33b0-4a81-b7f8-df470e322b2c",
+                "ordinal": 1
+              },
+              {
+                "name": "Month",
+                "column": "Month",
+                "lineageTag": "805ffdfc-351a-4505-ad18-69887bb7d116",
+                "ordinal": 2
+              },
+              {
+                "name": "Day",
+                "column": "Day",
+                "lineageTag": "06b6c9a0-caf7-41e4-bbc7-4a44df164524",
+                "ordinal": 3
+              }
+            ],
+            "lineageTag": "e2de7e02-8344-4885-abe8-50dbabaaf94f"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "660ea092-3406-420b-8425-3c139c1cfc89",
+        "partitions": [
+          {
+            "name": "LocalDateTable_906db937-8727-429d-83dd-47e676ebf574",
+            "mode": "import",
+            "source": {
+              "expression": "Calendar(Date(Year(MIN('International_sale_Report'[Months])), 1, 1), Date(Year(MAX('International_sale_Report'[Months])), 12, 31))",
+              "type": "calculated"
+            }
+          }
+        ],
+        "showAsVariationsOnly": true
+      },
+      {
+        "name": "Expense_IIGF",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "index",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "6c345e13-b85f-4c18-ba26-f1044ff2e8ee",
+            "sourceColumn": "index",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Particular",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "05daa260-9e2d-4a78-a279-38f74c2e279a",
+            "sourceColumn": "Particular",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Amount",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "508f4dfb-555a-40a4-81a0-08fc91937d5c",
+            "sourceColumn": "Amount",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Particular2",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "f7017ae2-4edb-4531-a094-3ca19e531ec8",
+            "sourceColumn": "Particular2",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Amount2",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "e1d21a2f-d8ec-4453-8e47-593f77515798",
+            "sourceColumn": "Amount2",
+            "summarizeBy": "sum"
+          }
+        ],
+        "lineageTag": "018e6b15-567b-4793-aa23-b730e65092bf",
+        "partitions": [
+          {
+            "name": "Expense_IIGF",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Excel.Workbook(File.Contents(\"C:\\Users\\Lenovo\\Desktop\\Quantum Analytics DAF program\\DAFI Project\\Project Analysis Power BI\\Project 6 E-commerce Sales Dataset\\excel\\Expense IIGF.xlsx\"), null, true),",
+                "    Expense_IIGF_Table = Source{[Item=\"Expense_IIGF\",Kind=\"Table\"]}[Data],",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(Expense_IIGF_Table,{{\"index\", Int64.Type}, {\"Particular\", type any}, {\"Amount\", Int64.Type}, {\"Particular2\", type text}, {\"Amount2\", Int64.Type}}),",
+                "    #\"Removed Duplicates\" = Table.Distinct(#\"Changed Type\"),",
+                "    #\"Removed Blank Rows\" = Table.SelectRows(#\"Removed Duplicates\", each not List.IsEmpty(List.RemoveMatchingItems(Record.FieldValues(_), {\"\", null}))),",
+                "    #\"Removed Errors\" = Table.RemoveRowsWithErrors(#\"Removed Blank Rows\", {\"Amount2\", \"Particular2\", \"Amount\", \"Particular\", \"index\"}),",
+                "    #\"Filtered Rows\" = Table.SelectRows(#\"Removed Errors\", each ([Particular] <> null) and ([Particular2] <> null))",
+                "in",
+                "    #\"Filtered Rows\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Cloud_Warehouse_Compersion_chart",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "index",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "3129252d-7da6-475a-ab0d-f1614c3fc6a9",
+            "sourceColumn": "index",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Shiprocket",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "03e110af-4b50-48a0-801f-2bff75899b69",
+            "sourceColumn": "Shiprocket",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "INCREFF",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "e07e71e6-958f-49c8-af83-02017e978f81",
+            "sourceColumn": "INCREFF",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "7c4544f8-c196-4509-a5e8-25f1fbd8dc86",
+        "partitions": [
+          {
+            "name": "Cloud_Warehouse_Compersion_chart",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Excel.Workbook(File.Contents(\"C:\\Users\\Lenovo\\Desktop\\Quantum Analytics DAF program\\DAFI Project\\Project Analysis Power BI\\Project 6 E-commerce Sales Dataset\\excel\\Cloud Warehouse Compersion Chart.xlsx\"), null, true),",
+                "    Cloud_Warehouse_Compersion_chart_Table = Source{[Item=\"Cloud_Warehouse_Compersion_chart\",Kind=\"Table\"]}[Data],",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(Cloud_Warehouse_Compersion_chart_Table,{{\"index\", Int64.Type}, {\"Shiprocket\", type text}, {\"Unnamed: 1\", type text}, {\"INCREFF\", type any}}),",
+                "    #\"Removed Blank Rows\" = Table.SelectRows(#\"Changed Type\", each not List.IsEmpty(List.RemoveMatchingItems(Record.FieldValues(_), {\"\", null}))),",
+                "    #\"Removed Columns\" = Table.RemoveColumns(#\"Removed Blank Rows\",{\"Unnamed: 1\"})",
+                "in",
+                "    #\"Removed Columns\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Amazon_Sale_Report",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "index",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "e027a1ac-b6dc-48ac-b6e0-2cea46744255",
+            "sourceColumn": "index",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Order ID",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "285a44f0-7f89-4b12-81d4-f3d7721957a5",
+            "sourceColumn": "Order ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "Long Date",
+            "lineageTag": "6bd11700-a1b5-449f-b76a-076d90692f3e",
+            "sourceColumn": "Date",
+            "summarizeBy": "none",
+            "variations": [
+              {
+                "name": "Variation",
+                "defaultHierarchy": {
+                  "hierarchy": "Date Hierarchy",
+                  "table": "LocalDateTable_415efa59-1671-4cb4-8f28-2a7b7ed11849"
+                },
+                "isDefault": true,
+                "relationship": "efad771f-2d72-445e-a232-78042c5d0036"
+              }
+            ]
+          },
+          {
+            "name": "Status",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "afe52acb-656b-4558-9812-9fafef04d49d",
+            "sourceColumn": "Status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Fulfilment",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "6930c7a6-bbbc-4a1d-8802-c92b3e1c6636",
+            "sourceColumn": "Fulfilment",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Sales Channel ",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "53863e9a-ecf8-4151-8467-c358df4859a3",
+            "sourceColumn": "Sales Channel ",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ship-service-level",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "a87d1c7a-9436-4957-8201-4b7c14ee1410",
+            "sourceColumn": "ship-service-level",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Style",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "446eef7c-619a-4abb-8bec-853e3dc1e869",
+            "sourceColumn": "Style",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SKU",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "5a981aac-d71a-42ea-a303-7ba350551406",
+            "sourceColumn": "SKU",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Category",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "f4dd9327-ac30-42f3-a617-d8da7a38498d",
+            "sourceColumn": "Category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Size",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "db03f91c-26d0-46d0-bfd2-94a0680d9159",
+            "sourceColumn": "Size",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ASIN",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "a6491e8f-477b-4408-9e43-e86492f9fe05",
+            "sourceColumn": "ASIN",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Courier Status",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "89fbdb49-4e21-485f-a27c-6b62618613e0",
+            "sourceColumn": "Courier Status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Qty",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "91e1557e-bc7b-46dc-8f05-55b284a35f2b",
+            "sourceColumn": "Qty",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "currency",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "ac1e6d56-3247-42c5-9380-5d39aa6a8e68",
+            "sourceColumn": "currency",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Amount",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "PBI_FormatHint",
+                "value": "{\"isGeneralNumber\":true}"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "b9093ae1-4052-4eef-9a98-278668fe9a81",
+            "sourceColumn": "Amount",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "ship-city",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "e9582e91-c89f-4303-b91c-5831e2cdc8e3",
+            "sourceColumn": "ship-city",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ship-state",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "f3cb815d-8077-44e9-a3f0-cc0ee676d710",
+            "sourceColumn": "ship-state",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ship-postal-code",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "84eefcd2-a9d5-419f-ac8e-e0ee70803011",
+            "sourceColumn": "ship-postal-code",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "ship-country",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "632eb7b2-7759-4a92-b024-8dedaa41defd",
+            "sourceColumn": "ship-country",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "promotion-ids",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "87f06309-4155-4949-9def-5e93f7ec77fa",
+            "sourceColumn": "promotion-ids",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "B2B",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "boolean",
+            "formatString": "\"TRUE\";\"TRUE\";\"FALSE\"",
+            "lineageTag": "9b3ae432-3b3e-4746-b0d6-d32432a65b65",
+            "sourceColumn": "B2B",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "fulfilled-by",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "1aa4e730-e61c-4686-a7c6-c3f94487c844",
+            "sourceColumn": "fulfilled-by",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Unnamed: 22",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "3a7f8b59-e2a8-489a-b4cb-6db8616c0747",
+            "sourceColumn": "Unnamed: 22",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Month Name",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "e015203e-12ea-4063-98d6-bbfde64a0ca0",
+            "sourceColumn": "Month Name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "22e05e24-d6da-420a-9ea0-86c8c49d51f5",
+            "sourceColumn": "Year",
+            "summarizeBy": "sum"
+          }
+        ],
+        "lineageTag": "806e98fe-e663-4ca4-b561-78973bc7289f",
+        "partitions": [
+          {
+            "name": "Amazon_Sale_Report",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Excel.Workbook(File.Contents(\"C:\\Users\\Lenovo\\Desktop\\Quantum Analytics DAF program\\DAFI Project\\Project Analysis Power BI\\Project 6 E-commerce Sales Dataset\\excel\\Amazon Sale Report.xlsx\"), null, true),",
+                "    Amazon_Sale_Report_Table = Source{[Item=\"Amazon_Sale_Report\",Kind=\"Table\"]}[Data],",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(Amazon_Sale_Report_Table,{{\"index\", Int64.Type}, {\"Order ID\", type text}, {\"Date\", type date}, {\"Status\", type text}, {\"Fulfilment\", type text}, {\"Sales Channel \", type text}, {\"ship-service-level\", type text}, {\"Style\", type text}, {\"SKU\", type text}, {\"Category\", type text}, {\"Size\", type text}, {\"ASIN\", type text}, {\"Courier Status\", type text}, {\"Qty\", Int64.Type}, {\"currency\", type text}, {\"Amount\", type number}, {\"ship-city\", type text}, {\"ship-state\", type text}, {\"ship-postal-code\", Int64.Type}, {\"ship-country\", type text}, {\"promotion-ids\", type text}, {\"B2B\", type logical}, {\"fulfilled-by\", type text}, {\"Unnamed: 22\", type any}}),",
+                "    #\"Filtered Rows\" = Table.SelectRows(#\"Changed Type\", each ([currency] = \"INR\") and ([#\"ship-country\"] = \"IN\")),",
+                "    #\"Inserted Month Name\" = Table.AddColumn(#\"Filtered Rows\", \"Month Name\", each Date.MonthName([Date]), type text),",
+                "    #\"Inserted Year\" = Table.AddColumn(#\"Inserted Month Name\", \"Year\", each Date.Year([Date]), Int64.Type),",
+                "    #\"Filtered Rows1\" = Table.SelectRows(#\"Inserted Year\", each true)",
+                "in",
+                "    #\"Filtered Rows1\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LocalDateTable_415efa59-1671-4cb4-8f28-2a7b7ed11849",
+        "annotations": [
+          {
+            "name": "__PBI_LocalDateTable",
+            "value": "true"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataCategory": "PaddedDateTableDates",
+            "dataType": "dateTime",
+            "isHidden": true,
+            "isNameInferred": true,
+            "lineageTag": "c90afd6d-cb33-41ca-9405-95aed0ebc938",
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Year"
+              }
+            ],
+            "dataCategory": "Years",
+            "dataType": "int64",
+            "expression": "YEAR([Date])",
+            "isHidden": true,
+            "lineageTag": "fdc98d3f-e96d-4d4f-ace4-1327e9407ea1",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "MonthNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "MonthNumber"
+              }
+            ],
+            "dataCategory": "MonthOfYear",
+            "dataType": "int64",
+            "expression": "MONTH([Date])",
+            "isHidden": true,
+            "lineageTag": "a7a08d47-7892-4342-a014-ecf64e65309e",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Month"
+              }
+            ],
+            "dataCategory": "Months",
+            "dataType": "string",
+            "expression": "FORMAT([Date], \"MMMM\")",
+            "isHidden": true,
+            "lineageTag": "ca20d8e3-d2b5-436a-94b8-63618f4d71f2",
+            "sortByColumn": "MonthNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "QuarterNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "QuarterNumber"
+              }
+            ],
+            "dataCategory": "QuarterOfYear",
+            "dataType": "int64",
+            "expression": "INT(([MonthNo] + 2) / 3)",
+            "isHidden": true,
+            "lineageTag": "6e4b884e-08d7-4da3-83f6-1211120524fd",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Quarter",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Quarter"
+              }
+            ],
+            "dataCategory": "Quarters",
+            "dataType": "string",
+            "expression": "\"Qtr \" & [QuarterNo]",
+            "isHidden": true,
+            "lineageTag": "48dfe032-0b77-4f82-9bd9-8cedffacb771",
+            "sortByColumn": "QuarterNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Day",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Day"
+              }
+            ],
+            "dataCategory": "DayOfMonth",
+            "dataType": "int64",
+            "expression": "DAY([Date])",
+            "isHidden": true,
+            "lineageTag": "ce70d526-e6f3-4b0c-932a-1d3d1e9cb952",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Date Hierarchy",
+            "annotations": [
+              {
+                "name": "TemplateId",
+                "value": "DateHierarchy"
+              }
+            ],
+            "levels": [
+              {
+                "name": "Year",
+                "column": "Year",
+                "lineageTag": "e708c648-1dee-4046-bc96-372e9f88a1bb",
+                "ordinal": 0
+              },
+              {
+                "name": "Quarter",
+                "column": "Quarter",
+                "lineageTag": "de2a2f33-f651-4d14-987f-b7b231e69183",
+                "ordinal": 1
+              },
+              {
+                "name": "Month",
+                "column": "Month",
+                "lineageTag": "d736745a-8b66-4aae-aa8e-b28c6ec06d35",
+                "ordinal": 2
+              },
+              {
+                "name": "Day",
+                "column": "Day",
+                "lineageTag": "43681d44-2d89-412c-a0be-822f1788b6c3",
+                "ordinal": 3
+              }
+            ],
+            "lineageTag": "a021a270-22ad-41bf-9dd0-bd3f414201df"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "390d83c8-e519-4275-bd6c-d76828bc4c28",
+        "partitions": [
+          {
+            "name": "LocalDateTable_415efa59-1671-4cb4-8f28-2a7b7ed11849",
+            "mode": "import",
+            "source": {
+              "expression": "Calendar(Date(Year(MIN('Amazon_Sale_Report'[Date])), 1, 1), Date(Year(MAX('Amazon_Sale_Report'[Date])), 12, 31))",
+              "type": "calculated"
+            }
+          }
+        ],
+        "showAsVariationsOnly": true
+      },
+      {
+        "name": "DAX",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Column1",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "1731085e-e50e-46fc-a004-bbcae63ffd63",
+            "sourceColumn": "Column1",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "5c0e1047-7e89-45f7-ad29-1827d6cf4da1",
+        "measures": [
+          {
+            "name": "total sales amount",
+            "annotations": [
+              {
+                "name": "PBI_FormatHint",
+                "value": "{\"isGeneralNumber\":true}"
+              }
+            ],
+            "expression": "CALCULATE(SUM(Amazon_Sale_Report[Amount] ) + (SUM(International_sale_Report[GROSS AMT])))",
+            "lineageTag": "ab587aeb-2445-4c11-b407-659a565a09e1"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DAX",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText(\"i44FAA==\", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(Source,{{\"Column1\", type text}})",
+                "in",
+                "    #\"Changed Type\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
